@@ -6,6 +6,7 @@ func main() {
 	calculator()
 }
 
+// 计算器
 func calculator() {
 	var x, y int  //定义x y两个整数变量
 	var op string //对应 + - * /
