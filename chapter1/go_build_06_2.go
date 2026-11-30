@@ -7,7 +7,7 @@ import (
 var a1 int = 7
 var b1 int = 9
 
-func main() {
+func main2() {
 	a1, b1, c1 := 10, 20, 0
 	fmt.Println("a1 = ", a1)
 	fmt.Println("b1 = ", b1)
