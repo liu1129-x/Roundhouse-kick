@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func main() {
+func main5() {
 	var n int
 	fmt.Print("输入科目数量:")
 	fmt.Scan(&n)

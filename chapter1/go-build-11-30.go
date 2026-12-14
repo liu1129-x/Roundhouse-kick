@@ -23,7 +23,7 @@ import (
 // }
 
 // 方式三
-func main() {
+func main3() {
 	//调用函数，对每个元素进行求平方根操作
 	arr := []float64{1, 9, 16, 25, 30}
 	visit(arr, func(v float64) {

@@ -9,7 +9,9 @@ func clac(a, b int, op Op) int {
 	return op(a, b)
 }
 
-// func main() {
-// 	sum := clac(3, 4, func(a, b int) int { return a + b })
-// 	fmt.Println(sum)
-// }
+func main() {
+	sum := clac(3, 4, func(a, b int) int { return a + b })
+	fmt.Println(sum)
+}
+
+//基础函数
