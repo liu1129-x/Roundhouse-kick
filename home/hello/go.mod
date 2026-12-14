@@ -1,6 +1,6 @@
 module example.com/hello
 
-go 1.27.3
+go 1.26.8
 
 replace example.com/greetings => ../greetings
 

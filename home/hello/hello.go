@@ -1,27 +1,21 @@
 package main
 
 import (
-	// "fmt"
+	"fmt"
+	"log"
 
 	"example.com/greetings"
 )
 
 func main() {
-	// message := greetings.Hello("Gladys")
-	// fmt.Println(message)
+	log.SetPrefix("greetings: ")
+	log.SetFlags(0)
 
-	// message := greetings.Sum(1223)
-	// fmt.Println(message)
+	message, err := greetings.Hello("小王")
 
-	// message := greetings.Tom(10)
-	// fmt.Println(message)
+	if err != nil {
+		log.Fatal(err)
+	}
 
-	// fmt.Println(greetings.Tom(1))
-
-	// x := 5
-	// result := greetings.Tom(x, &x)
-	// fmt.Println(x, result)
-
-	// result :=
-	greetings.Peloep()
+	fmt.Println(message)
 }
